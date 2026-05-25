@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+<h1 class="home-title">Personal Finance Tracker</h1>
+
+<div class="balance-card">
+    <h2>Current Balance</h2>
+    <div class="balance-amount">
+        RM {{ balance }}
+    </div>
+</div>
+
+<h2 class="transactions-title">Recent Transactions</h2>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Type</th>
+    </tr>
+
+    {% for transaction in transactions %}
+    <tr>
+        <td>{{ transaction.title }}</td>
+        <td>RM {{ transaction.amount }}</td>
+        <td>{{ transaction.type }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

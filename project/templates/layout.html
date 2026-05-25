@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/add">Add Transaction</a>
+        <a href="/history">History</a>
+        <a href="/logout">Logout</a>
+    </nav>
+
+    <main>
+        {% block body %}{% endblock %}
+    </main>
+</body>
+</html>
